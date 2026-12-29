@@ -7,7 +7,7 @@ const Token = new Schema({
   userId: { type: Schema.Types.ObjectId, ref: 'User', required: true },
   expireAt: {
     type: Date,
-    default: new Date(),
+    default: Date.now,
     expires: 60 * 60 * 24 * 30,
   },
 });

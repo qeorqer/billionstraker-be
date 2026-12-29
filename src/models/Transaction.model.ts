@@ -13,7 +13,7 @@ const schema: Schema = new Schema({
   balanceToSubtract: { type: String, required: false },
   transactionType: { type: String, enum: transactionTypes, required: true },
   category: { type: String, required: false },
-  date: { type: Date, default: new Date(), required: true },
+  date: { type: Date, default: Date.now, required: true },
 });
 
 export type MongooseTransaction = Document & Transaction;
